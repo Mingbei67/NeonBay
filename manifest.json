@@ -1,1 +1,54 @@
-PLACEHOLDER
+{
+  "schema": 1,
+  "name": "霓虹湾 Neon Bay",
+  "latest": "0.3.0",
+  "homepage": "https://github.com/Mingbei67/NeonBay",
+  "announce": "v0.3 已上线：打手/警察 AI 会绕走换位、短点射、残血找掩体探头；体素坍塌碎块、真实枪口火光与后坐。点击「下载」页即可在线安装。",
+  "versions": [
+    {
+      "id": "0.3.0",
+      "title": "v0.3 南滩区 · 战斗 AI + 坍塌破坏",
+      "date": "2026-12-23",
+      "size": 277256256,
+      "sha256": "f2923b32499ac9c1d333e4dadcc25fda38997c9a0acf8cbf656afad4ca2f8529",
+      "urls": ["https://aka.doubaocdn.com/s/nKtisuwWle"],
+      "notes": ["打手/警察 AI：绕走换位、2~3 发点射、残血自动找掩体并探头扫射", "体素坍塌：失去支撑的灯柱/棕榈树/木箱堆会整段坠落成物理碎块", "真实枪口火光、开火后坐、子弹从枪口射出"]
+    },
+    {
+      "id": "0.2.2",
+      "title": "v0.2.2 射击动作 + 建筑立面立体化",
+      "date": "2026-12-23",
+      "size": 277250320,
+      "sha256": "38aabe84b838d6a9848ef08d951ef90c2e0f10eff45a5bf24a1e512bd34c5250",
+      "urls": ["https://aka.doubaocdn.com/s/HotU4MMCt9"],
+      "notes": ["持枪瞄准、开火后坐与枪口火光", "约 100 个立体阳台、檐口、腰线、遮阳棚、入口雨棚、立体霓虹灯箱与屋顶设备"]
+    },
+    {
+      "id": "0.2.1",
+      "title": "v0.2.1 画质与角色增强",
+      "date": "2026-12-23",
+      "size": 277243856,
+      "sha256": "e543dba1ca74c1d3e07a6a27bce8bfba854a20a5f68a34678020afc4225d7259",
+      "urls": ["https://aka.doubaocdn.com/s/6t6y6WBoOB"],
+      "notes": ["沙丘地形、浪花、写实棕榈树、遮阳伞、躺椅、救生员塔", "法线贴图、4096 柔和阴影、持枪姿态、人物配色/体型变体"]
+    },
+    {
+      "id": "0.2.0",
+      "title": "v0.2.0 写实化画质版",
+      "date": "2026-12-22",
+      "size": 261167664,
+      "sha256": "f4cf0647f45441d564baabf86da4fe0cfee217234e5e22414c4df4cb40994892",
+      "urls": ["https://aka.doubaocdn.com/s/wUoAQ4h8X1"],
+      "notes": ["写实人物模型（7 套造型 + 走/跑动画）", "写实跑车模型、14 类 PBR 材质、HDRI 夜空、动态海面、发光招牌与大地图重绘"]
+    },
+    {
+      "id": "0.1.0",
+      "title": "v0.1.0 南滩区初版",
+      "date": "2026-12-22",
+      "size": 97749984,
+      "sha256": "7ebf66eecb348304f174c766ef21427f26d7e0163a0d742277e8cc39c1f2ee5c",
+      "urls": ["https://aka.doubaocdn.com/s/sy1fUy7w64"],
+      "notes": ["3D 体素城市初版：收债任务、通缉系统、体素破坏、可驾驶车辆、大地图（M）"]
+    }
+  ]
+}
